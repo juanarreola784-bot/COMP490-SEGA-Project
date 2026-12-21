@@ -52,3 +52,11 @@ For each substantial AI-assisted change, record:
 - **Limitations and follow-up:** Students must create and explain their own ORM
   entities, relationships, constraints, validation schemas, and persistence
   behavior. The starter does not yet provide schema migrations.
+
+## 2026-12-20: Project planning documents and setup guidance
+
+- **Goal and context:** Review the current repository structure, help the student get the starter application and tests running from PowerShell, and add project planning documents while the application domain and feature requirements are still undecided.
+- **AI assistance:** Codex summarized the existing FastAPI entry point, SQLAlchemy session setup, placeholder app packages, starter tests, and documentation templates. It explained that the README's `source` activation command is for Unix-like shells and provided PowerShell commands to create/activate the virtual environment, install requirements, and run pytest or Uvicorn through the environment's Python. It created `docs/project-proposal.md` and `docs/backlog.md`.
+- **Review decisions:** The proposal describes the existing starter and technical direction without inventing a product domain. The backlog contains eight ordered tasks across requirements, design, persistence, schemas, services, API routes, and end-to-end verification. Requirement links remain marked TBD until the team defines stable FR IDs in `docs/requirements.md`.
+- **Verification:** Reviewed the existing requirements template, README, architecture template, and the two new planning documents for consistency with the starter and each other. No application code or tests were run as part of this documentation and setup-guidance work.
+- **Limitations and follow-up:** The team still needs to choose the product problem, users, and release scope, then replace the SRS prompts and TBD backlog references with approved requirements. The PowerShell commands were guidance; the student's reported command-not-found errors were not independently reproduced or diagnosed from complete terminal output.
