@@ -60,12 +60,13 @@ tests, architecture decisions, and future changes can refer to it.
 
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
-| FR-001 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
-| FR-002 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
-| FR-003 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
-| FR-004 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
-| FR-005 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
-| FR-006 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-000 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
+| FR-001 | The user can add as many items and prices as they want |
+| FR-002 | Upon list update, the user can see their potential spending update instantly |
+| FR-003 | The user can edit, delete, or restore items |
+| FR-004 | The user can complete purchases to remove them from the remaining total |
+| FR-005 | The user can see how long they've been considering each purchase. |
+| FR-006 | The user can set a budget and see how their items affect their budget |
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
 release**.
