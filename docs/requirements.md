@@ -7,11 +7,11 @@
 
 | Field | Value |
 | --- | --- |
-| Project | [Project name] |
-| Authors | [Names] |
-| Version | [For example, 1.0] |
-| Last updated | [YYYY-MM-DD] |
-| Status | [Draft / In review / Approved] |
+| Project | [Impulsive BAI] |
+| Authors | [Juan Arreola] |
+| Version | [1.0] |
+| Last updated | [2026-12-20] |
+| Status | [Draft] |
 
 ## 1. Purpose and Scope
 
@@ -62,6 +62,10 @@ tests, architecture decisions, and future changes can refer to it.
 | --- | --- | --- | --- |
 | FR-001 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
 | FR-002 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-003 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-004 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-005 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-006 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
 release**.
