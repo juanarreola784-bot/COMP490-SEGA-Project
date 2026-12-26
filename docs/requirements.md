@@ -61,12 +61,12 @@ tests, architecture decisions, and future changes can refer to it.
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
 | FR-000 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
-| FR-001 | The user can add as many items and prices as they want |
-| FR-002 | Upon list update, the user can see their potential spending update instantly |
-| FR-003 | The user can edit, delete, or restore items |
-| FR-004 | The user can complete purchases to remove them from the remaining total |
-| FR-005 | The user can see how long they've been considering each purchase. |
-| FR-006 | The user can set a budget and see how their items affect their budget |
+| FR-001 | Users can add items and prices to a local wishlist on the app only visile to them|
+| FR-002 | Users can see their total potential spending update with each item added or removed |
+| FR-003 | Users can edit, delete, or items on their list |
+| FR-004 | User can add a savings plan for their items |
+| FR-005 | Users can see how long they've been considering each purchase. |
+| FR-006 | Users can set a budget and see how their items affect their budget |
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
 release**.
