@@ -60,7 +60,6 @@ tests, architecture decisions, and future changes can refer to it.
 
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
-| FR-000 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
 | FR-001 | Users can add items and prices to a local wishlist on the app only visile to them|
 | FR-002 | Users can see their total potential spending update with each item added or removed |
 | FR-003 | Users can edit, delete, or items on their list |
