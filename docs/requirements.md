@@ -60,12 +60,18 @@ tests, architecture decisions, and future changes can refer to it.
 
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
-| FR-001 | Users can add items and prices to a local wishlist on the app only visile to them|
-| FR-002 | Users can see their total potential spending update with each item added or removed |
-| FR-003 | Users can edit, delete, or items on their list |
-| FR-004 | User can add a savings plan for their items |
-| FR-005 | Users can see how long they've been considering each purchase. |
-| FR-006 | Users can set a budget and see how their items affect their budget |
+| FR-001 | Users can create an item task and associate a name and price with them | MUST | a valid item task is stored and linked to its name and price; an item task missing either parameter is rejected with an appropriate error |
+| FR-002 | Users can edit the name and price of existing item tasks | SHOULD | a valid item task change is stored and linked to its related item task |
+| FR-003 | Users can delete a valid item task from their app |
+| FR-004 | User can create a savings subtask associated with an existing item task | MUST | a valid savings subtask is stored and linked to its item task; a nonexistent item task is rejected with an appropriate error |
+| FR-005 | The system shall combine the price parameters associated with all valid item tasks and project it on the user's screen home screen |
+| FR-006 | Users can create and name a list project to group related items tasks together | MUST | a valid list project is stored and linked to its related item tasks; an item list with less than two item tasks is rejected with an appropriate error |
+| FR-007 | Users can delete a remove item task from its associated list project |
+| FR-008 | The system shall combine the price parameters associated with all item valid tasks in a list project and project it on the user's list screen |
+| FR-009 | The system shall store the time that has elapsed since the specific item task was created and project it on the specific item task's page |
+| FR-010 | The system shall reliably update with each user initiated change |
+| FR-011 | The system shall limit operations while the user is not currently using it |
+| FR-012 | The system shall store all information locally |
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
 release**.
@@ -77,11 +83,9 @@ not apply, and add any project-specific constraints.
 
 | ID | Category | Requirement and measure |
 | --- | --- | --- |
-| NFR-001 | Performance | [For example: 95% of API responses shall complete within 500 ms under a stated workload.] |
-| NFR-002 | Security and privacy | [State required authentication, authorization, data handling, or threat control.] |
-| NFR-003 | Accessibility | [State the applicable standard or specific keyboard, contrast, and assistive-technology behavior.] |
-| NFR-004 | Reliability | [State an availability, recovery, consistency, or failure-handling target.] |
-| NFR-005 | Maintainability | [State expectations for tests, modularity, documentation, or code quality.] |
+| NFR-001 | Performance | For a local database containing up to 100 wishlist items, at least 95% of read and write API requests shall complete within 1 second, excluding application startup time. |
+| NFR-002 | Reliability | After the system confirms a successful create, update, or delete operation, the change shall remain available after the application restarts. A failed operation shall not leave a partially applied change. |
+| NFR-003 | Privacy | Wishlist, budget, and savings-plan data shall be stored only in the configured application database. The application shall not transmit this data to an external service. |
 
 ## 6. Data Requirements
 
@@ -142,3 +146,8 @@ rows as implementation progresses.
 | Term | Definition |
 | --- | --- |
 | [Domain term or acronym] | [Plain-language meaning] |
+
+## 12. AI-Assisted Requirements Review
+
+| Recommendation 1 | Reconsider the Non-Functional Requirements that were originally stated | Accepted |  |
+| Recommendation 2 | Reconsider the Functional requirements priority wording | Rejected | current terms line up with the ones mentioned underneath Functional Requirements table |
